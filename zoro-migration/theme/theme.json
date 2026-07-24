@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "custom-zoro-three-sword-style",
+  "name": "索隆 · 三刀流",
+  "tagline": "Three swords. One direction.",
+  "quote": "Three swords. One direction.",
+  "appearance": "dark",
+  "image": "background.jpg",
+  "art": {
+    "focusX": 0.76,
+    "focusY": 0.48,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  }
+}
