@@ -1,0 +1,71 @@
+FILELIST.txt
+MANIFEST.json
+README.md
+SHA256SUMS
+autostart/com.openai.codex-dream-skin-autostart.plist.template
+autostart/watchdog.sh
+engine/codex-dream-skin-studio/.gitignore
+engine/codex-dream-skin-studio/CHANGELOG.md
+engine/codex-dream-skin-studio/CLIENT_DEPLOY_PROMPT.md
+engine/codex-dream-skin-studio/Customize Codex Dream Skin.command
+engine/codex-dream-skin-studio/Install Codex Dream Skin.command
+engine/codex-dream-skin-studio/Install Menu Bar.command
+engine/codex-dream-skin-studio/LICENSE
+engine/codex-dream-skin-studio/NOTICE.md
+engine/codex-dream-skin-studio/README.md
+engine/codex-dream-skin-studio/Restore Codex Dream Skin.command
+engine/codex-dream-skin-studio/SKILL.md
+engine/codex-dream-skin-studio/Start Codex Dream Skin.command
+engine/codex-dream-skin-studio/VERSION
+engine/codex-dream-skin-studio/Verify Codex Dream Skin.command
+engine/codex-dream-skin-studio/agents/openai.yaml
+engine/codex-dream-skin-studio/assets/dream-skin.css
+engine/codex-dream-skin-studio/assets/portal-hero.png
+engine/codex-dream-skin-studio/assets/renderer-inject.js
+engine/codex-dream-skin-studio/assets/theme.json
+engine/codex-dream-skin-studio/client-delivery/使用说明.txt
+engine/codex-dream-skin-studio/client-delivery/给 Codex 的部署提示词.md
+engine/codex-dream-skin-studio/menubar/codex_dream_skin.10s.sh
+engine/codex-dream-skin-studio/package.json
+engine/codex-dream-skin-studio/presets/README.md
+engine/codex-dream-skin-studio/presets/preset-arina-hashimoto/background.jpg
+engine/codex-dream-skin-studio/presets/preset-arina-hashimoto/theme.json
+engine/codex-dream-skin-studio/presets/preset-gothic-void-crusade/background.jpg
+engine/codex-dream-skin-studio/presets/preset-gothic-void-crusade/theme.json
+engine/codex-dream-skin-studio/references/acceptance-report-2026-07-15.md
+engine/codex-dream-skin-studio/references/asset-provenance.md
+engine/codex-dream-skin-studio/references/incident-review.md
+engine/codex-dream-skin-studio/references/qa-inventory.md
+engine/codex-dream-skin-studio/references/runtime-notes.md
+engine/codex-dream-skin-studio/scripts/apply-from-menubar-macos.sh
+engine/codex-dream-skin-studio/scripts/build-client-release.sh
+engine/codex-dream-skin-studio/scripts/build-release.sh
+engine/codex-dream-skin-studio/scripts/common-macos.sh
+engine/codex-dream-skin-studio/scripts/customize-theme-macos.sh
+engine/codex-dream-skin-studio/scripts/doctor-macos.sh
+engine/codex-dream-skin-studio/scripts/image-metadata.mjs
+engine/codex-dream-skin-studio/scripts/injector.mjs
+engine/codex-dream-skin-studio/scripts/install-dream-skin-macos.sh
+engine/codex-dream-skin-studio/scripts/install-menubar-macos.sh
+engine/codex-dream-skin-studio/scripts/load-image-theme-macos.sh
+engine/codex-dream-skin-studio/scripts/pause-dream-skin-macos.sh
+engine/codex-dream-skin-studio/scripts/prepare-standalone-docs.sh
+engine/codex-dream-skin-studio/scripts/restore-dream-skin-macos.sh
+engine/codex-dream-skin-studio/scripts/stage-theme.mjs
+engine/codex-dream-skin-studio/scripts/start-dream-skin-macos.sh
+engine/codex-dream-skin-studio/scripts/status-dream-skin-macos.sh
+engine/codex-dream-skin-studio/scripts/switch-theme-macos.sh
+engine/codex-dream-skin-studio/scripts/theme-config.mjs
+engine/codex-dream-skin-studio/scripts/verify-dream-skin-macos.sh
+engine/codex-dream-skin-studio/scripts/write-theme.mjs
+engine/codex-dream-skin-studio/tests/image-metadata.test.mjs
+engine/codex-dream-skin-studio/tests/injector-bootstrap.test.mjs
+engine/codex-dream-skin-studio/tests/renderer-inject.test.mjs
+engine/codex-dream-skin-studio/tests/run-tests.sh
+engine/codex-dream-skin-studio/tests/theme-stage.test.mjs
+install.sh
+launchers/Disable Codex Dream Skin.command
+launchers/Enable Codex Dream Skin.command
+theme/background.jpg
+theme/theme.json
+uninstall-autostart.sh

@@ -1,0 +1,70 @@
+e921d8883234bfd804dcdeb6c3ff2017947ecdf23b94c68f85cb378840c1470b  ./FILELIST.txt
+07e6983e926b351004e288d9ccb1b091b41fa79a58c7bfec9fd4a68ed1f33e15  ./MANIFEST.json
+222fddf1f21ed8cc8814b223892e2613e5f0f7cafe9325592c96d24c2970b11f  ./README.md
+1554ff345763bf9735598910f2c8a2bcf8d02570414f9f45f238e5f26776bc72  ./autostart/com.openai.codex-dream-skin-autostart.plist.template
+f99b6e391a7d15d1295400095d66f6ef130a7c34fef3c301f85696d0aa3dc4a3  ./autostart/watchdog.sh
+5e48c605797851d165d4a261ee14bdd57c84ea04d03e1e89375d5d6d89e42115  ./engine/codex-dream-skin-studio/.gitignore
+3a8c953eb024b44f8d896b0b56f635e57c439c544607e09d7176437bd18e8379  ./engine/codex-dream-skin-studio/CHANGELOG.md
+a893ad4158786d15cfe11983fd39c887d9d25f59ddf7e1bf30f3dc6714871300  ./engine/codex-dream-skin-studio/CLIENT_DEPLOY_PROMPT.md
+1380281bc03ce748798083ca3cd7c5954ae23572f4254fe018869c11b3560f42  ./engine/codex-dream-skin-studio/Customize Codex Dream Skin.command
+a6f6dd95e50bf609ea5df4fb24a4a660cee4841f6ceab27cf245cf53db0a6328  ./engine/codex-dream-skin-studio/Install Codex Dream Skin.command
+326cbec417ea16fa98458dc0703bf4690ba2edca73130e1726064154e50f0ba0  ./engine/codex-dream-skin-studio/Install Menu Bar.command
+18f8478d0f9efd45307e5f17790194593b116658145c758ced3166398eb05b21  ./engine/codex-dream-skin-studio/LICENSE
+252f999f9e8c6501d8da3c8a25b82767337eaea0ab5f6c9c9461acf22491d177  ./engine/codex-dream-skin-studio/NOTICE.md
+b45f3739e831d11cf3302c69beb765446b4a1335ee081776a3d1bb1ea103a34f  ./engine/codex-dream-skin-studio/README.md
+7c79186950c7a2bafb1d7231c3a4f8558e85887e7ef6bd4f2cb8ae25d71d7bd2  ./engine/codex-dream-skin-studio/Restore Codex Dream Skin.command
+f6c84211d70e369468a5f66d829a66a0bdb11da8acdee07aa01c59b86cdc478c  ./engine/codex-dream-skin-studio/SKILL.md
+0e9b408967da71ffc029465c0257d9f8c30b8e9457c834eb986986495abc3878  ./engine/codex-dream-skin-studio/Start Codex Dream Skin.command
+1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d  ./engine/codex-dream-skin-studio/VERSION
+5f96ed01321dd26954b941ae5d680d8c12cdc9b3330f19a34540f14b719c469e  ./engine/codex-dream-skin-studio/Verify Codex Dream Skin.command
+009a378c442caab0fc00b5069f6d0009c2e739e66c5038cb9ba6b7ef6efa7911  ./engine/codex-dream-skin-studio/agents/openai.yaml
+2d699b86f0a34926ba13cab72238578399d5d1b34f76a68243ef782d87fa8520  ./engine/codex-dream-skin-studio/assets/dream-skin.css
+31bde93bb02d6723e0b6aa0ead675577604120acb0a6799163dd37f5cdd0a08e  ./engine/codex-dream-skin-studio/assets/portal-hero.png
+9adab4655c54740c2fcbbd5b2555aacdb659982b855706399b0f5367914511b3  ./engine/codex-dream-skin-studio/assets/renderer-inject.js
+fcce3f314500be1a58381ffe7f9a6b212912d54ff9a0e7d17b6664c1516f750e  ./engine/codex-dream-skin-studio/assets/theme.json
+37cef1f8d7b6126c2672a500a61505cc7e0b5a562876cd90b29eac8391a8767a  ./engine/codex-dream-skin-studio/client-delivery/使用说明.txt
+a893ad4158786d15cfe11983fd39c887d9d25f59ddf7e1bf30f3dc6714871300  ./engine/codex-dream-skin-studio/client-delivery/给 Codex 的部署提示词.md
+9f33cb662df1622969369dc166a5a59b0c56bb12315f7e4ca62811d6b4fbb09c  ./engine/codex-dream-skin-studio/menubar/codex_dream_skin.10s.sh
+e5044e644b6db8f5b5c48781a9efffb60de4101d2b466c2b73857f312c422935  ./engine/codex-dream-skin-studio/package.json
+e7ac235ab3879abeecdca2a1d0b091d664b9459b9f144cc101cc9531890e2614  ./engine/codex-dream-skin-studio/presets/README.md
+ada9d14333d0b8a08ce59d64bed1ffc33e6503ed3b141ab4dc9d1721c47af192  ./engine/codex-dream-skin-studio/presets/preset-arina-hashimoto/background.jpg
+04c5766fda1bbb19a657cebbdbd6663db0ff1acce600e31525914d7c4add90fe  ./engine/codex-dream-skin-studio/presets/preset-arina-hashimoto/theme.json
+b76a7cbe2ff9d923846e931984d243a7ba1f25de8d190b5c6412c809c41aee42  ./engine/codex-dream-skin-studio/presets/preset-gothic-void-crusade/background.jpg
+fd250dc6c0ec1eea724f59a86c7c126a6bd9b90798289483a00948d57e23e52e  ./engine/codex-dream-skin-studio/presets/preset-gothic-void-crusade/theme.json
+c80f3649d28b7edda252680f09f46b2ea8c3a5f5cef042e55f96b7d2353feaaa  ./engine/codex-dream-skin-studio/references/acceptance-report-2026-07-15.md
+3603429eac93ca050692ab2995a2ab3954bc052a05a96bfdfb02fed56d5f0044  ./engine/codex-dream-skin-studio/references/asset-provenance.md
+0138fa966c83c5eefa12ff20f60d0e6fa91bac04ff318cce317ccd024a3ff3af  ./engine/codex-dream-skin-studio/references/incident-review.md
+23cefc64ea88103aa8494654ffc7e03a9ff5c73e1b6ea0cf3dbdd338cc8142eb  ./engine/codex-dream-skin-studio/references/qa-inventory.md
+92068e396a9f2112c33f6962097d41145f38f7fcb5c766fcd5d655d9b4b9819e  ./engine/codex-dream-skin-studio/references/runtime-notes.md
+81d2cf77a7b1d7cabf27fc717a3acdc4f680d9dd1a3a46e8532230b4b916754e  ./engine/codex-dream-skin-studio/scripts/apply-from-menubar-macos.sh
+ada58b1fc8edf4479aa8c01907770c6835ce5c7a6c96d430fbb992a5ebf33173  ./engine/codex-dream-skin-studio/scripts/build-client-release.sh
+117ee8691eb55f0b2f464c2aabd556759d938f5e5e011858f3855ad196063f3a  ./engine/codex-dream-skin-studio/scripts/build-release.sh
+65337d8068e8284f90b88108ea724e5708c942fd2da5063846f7a97c2cfe30f1  ./engine/codex-dream-skin-studio/scripts/common-macos.sh
+4c296717b6f41cc2b74dcec4851509fc61a9a3f131065b2e6334dc68e3709c2e  ./engine/codex-dream-skin-studio/scripts/customize-theme-macos.sh
+d56e868072357e65b8b0d4dc1c18a48a02e5cd5bddceaa1ea1a7301472188f47  ./engine/codex-dream-skin-studio/scripts/doctor-macos.sh
+dfab5e726a7cf95f19c55f7f639659e2c70ebdd87cfb046bf18d67f692321a6a  ./engine/codex-dream-skin-studio/scripts/image-metadata.mjs
+4991e5f8681be085e22ada1b4b443a2ff3f7525af01e65bea6d068abfead2a1d  ./engine/codex-dream-skin-studio/scripts/injector.mjs
+8bf5835c60b617a9fb60c59d168aababe2c237231efe49ae908d463d49f43cf9  ./engine/codex-dream-skin-studio/scripts/install-dream-skin-macos.sh
+e40b176206ff69b05e717a544c40e6724f7bbbd9e307dac2d306a173fd16e589  ./engine/codex-dream-skin-studio/scripts/install-menubar-macos.sh
+784533f4becb79b26b603f75cbfa8327e58bf0ccfc2feb59d5255143ac084d00  ./engine/codex-dream-skin-studio/scripts/load-image-theme-macos.sh
+fea06358ebf5eaf3ac5da786f0d84a42f44adb4a19ec9fccd9421edad5c2ea57  ./engine/codex-dream-skin-studio/scripts/pause-dream-skin-macos.sh
+9af1c6cf1c1a1abc428dd82451667adc85a44b524f47cfd9446f0e0545377c06  ./engine/codex-dream-skin-studio/scripts/prepare-standalone-docs.sh
+f19ab9a969fc51723e091c25e385591dd7d7188482b394801481455ccadcfff0  ./engine/codex-dream-skin-studio/scripts/restore-dream-skin-macos.sh
+5eec33d0aa469b27261ca48f1df79b28175aa5b9647c67c73a04cf35bf81da29  ./engine/codex-dream-skin-studio/scripts/stage-theme.mjs
+857806fa4e9e16f380a10717f8abc8f50030bf9a9f38c81a783d663c3dab2f2b  ./engine/codex-dream-skin-studio/scripts/start-dream-skin-macos.sh
+cda5e17ebb1e3f4b6bd467e8ff85927a4fd2e3fd2bf358078948d0fe4ea32d7d  ./engine/codex-dream-skin-studio/scripts/status-dream-skin-macos.sh
+8b5b605b7ba5b10f99c0b500cb8942a4d36397343f31c9d256142ab0dc922bbe  ./engine/codex-dream-skin-studio/scripts/switch-theme-macos.sh
+a1ad340c6b19c8ca4f85f2f935c709a9b17cfb1b5772f029e80d9c0a96d89153  ./engine/codex-dream-skin-studio/scripts/theme-config.mjs
+f2ae0a22e30e5b806e78e234496f82f2e8c7c3622f7d07efe460356f99f73998  ./engine/codex-dream-skin-studio/scripts/verify-dream-skin-macos.sh
+367d9f8185f8559a99a3a544bc64d87c4babc5b83b67a132a38921257766f235  ./engine/codex-dream-skin-studio/scripts/write-theme.mjs
+6e79d7e44ab85bc80e5961f3b53f211b8202b2617cbf0c336a2b6af06f1358d9  ./engine/codex-dream-skin-studio/tests/image-metadata.test.mjs
+8ecc9748d1c3d883ebdc5595c2c0a096442d350fad06fa549fbed7b9d1d3088c  ./engine/codex-dream-skin-studio/tests/injector-bootstrap.test.mjs
+8b26d4604e6280fd55eee0d7b92415a9674ef0e627a77a925d1dd2ca3d3f250c  ./engine/codex-dream-skin-studio/tests/renderer-inject.test.mjs
+5570226f99adeac28127a83c16f56f5b5c6ff130792b31f692739b37e9ac2e17  ./engine/codex-dream-skin-studio/tests/run-tests.sh
+caf0cd51eb0e908c3f6895f0a3b52c4d76624860668e5691449b0fb6b0e89339  ./engine/codex-dream-skin-studio/tests/theme-stage.test.mjs
+f43e3e8aed8f1f34f8e79f68c7587bdd64e8bdcb87fca4c68628444aa9fceb04  ./install.sh
+c0cff562cca8bd092c75801e59ac148bd59209e41079f723a4b97cab9ac4136a  ./launchers/Disable Codex Dream Skin.command
+e050f7fecd5727331d99ef67177ef1024cf174fa40296d8b535a1f147b4e7b07  ./launchers/Enable Codex Dream Skin.command
+c8d589f497e031a2018739b24bc95c76d6b33dafeb0ae3953aa68a43ec5b5d80  ./theme/background.jpg
+934aa33b8b34400d02323030651d7813abc113b89400de71d86d9db4efa9ad11  ./theme/theme.json
+0d6e5e09290eb5a6a5127ac5d082ce8ca6bb9e4cb93cd59cf9dabbf68efe0051  ./uninstall-autostart.sh

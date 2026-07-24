@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "package": "codex-dream-skin-zoro-migration",
+  "createdAt": "2026-07-24",
+  "theme": {
+    "id": "custom-1784517458680",
+    "name": "索隆 · 三刀流",
+    "background": {
+      "path": "theme/background.jpg",
+      "width": 2560,
+      "height": 1440,
+      "format": "JPEG"
+    }
+  },
+  "engine": {
+    "name": "Codex Dream Skin Studio",
+    "version": "1.2.0",
+    "path": "engine/codex-dream-skin-studio",
+    "nodeRequirement": ">=20",
+    "runtime": "Signed Node.js bundled with the official Codex app",
+    "verifiedBundledNodeVersion": "24.14.0"
+  },
+  "sourceMac": {
+    "macOS": "15.6.1 (24G90)",
+    "codexBundleIdentifier": "com.openai.codex",
+    "codexVersion": "26.721.30844",
+    "codexBuild": "5813"
+  },
+  "sourcePaths": {
+    "activeTheme": "~/Library/Application Support/CodexDreamSkinStudio/theme",
+    "themeLibraryCopy": "~/Library/Application Support/CodexDreamSkinStudio/themes/img-20260720111737-51021",
+    "background2560": "<workspace>/work/zoro-theme/background.jpg",
+    "engine": "~/.codex/codex-dream-skin-studio",
+    "watchdog": "~/.codex/codex-dream-skin-autostart/watchdog.sh",
+    "launchAgent": "~/Library/LaunchAgents/com.openai.codex-dream-skin-autostart.plist",
+    "enableLauncher": "~/Desktop/Codex Dream Skin.command",
+    "restoreLauncher": "~/Desktop/Codex Dream Skin - Restore.command"
+  },
+  "security": {
+    "credentialsIncluded": false,
+    "logsIncluded": false,
+    "launchAgentUsesTargetHome": true
+  }
+}

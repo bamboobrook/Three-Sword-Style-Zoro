@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "custom-1784517458680",
+  "name": "索隆 · 三刀流",
+  "brandSubtitle": "THREE SWORD STYLE",
+  "tagline": "以三刀流的专注，斩开今天的难题。",
+  "projectPrefix": "选择项目 · ",
+  "projectLabel": "◉  选择项目",
+  "statusText": "SANTORYU ONLINE",
+  "quote": "NOTHING HAPPENED",
+  "image": "background.jpg",
+  "appearance": "dark",
+  "art": {
+    "safeArea": "left",
+    "taskMode": "ambient",
+    "focusX": 0.76,
+    "focusY": 0.43
+  },
+  "colors": {
+    "background": "#07100d",
+    "panel": "#0c1713",
+    "panelAlt": "#12261e",
+    "accent": "#6fce8a",
+    "accentAlt": "#a4e7b5",
+    "secondary": "#aabbb6",
+    "highlight": "#c8a969",
+    "text": "#eef5f1",
+    "muted": "#9cadA7",
+    "line": "rgba(111, 206, 138, .30)"
+  }
+}
